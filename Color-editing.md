@@ -14,4 +14,4 @@ There is not much to talk about here. You change the color in either the RGB (Re
 
 ![Edit HSV](https://github.com/Demexis/Starbound-ColorOptionsPicker/blob/master/Readme/readme_colorTransition_EditingHSV.png)
 
-Don't forget to press the _**"OK"**_ button to save the selected colors. Clicking on the _**"cross"**_ or the _**"Cancel"**_ button will return the old colors.
+Don't forget to press the **"OK"** button to save the selected colors. Clicking on the _**"cross"**_ or the _**"Cancel"**_ button will return the old colors.
