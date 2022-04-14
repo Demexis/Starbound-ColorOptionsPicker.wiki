@@ -8,4 +8,4 @@ Here you can also change the gender and set the checkbox to display/hide the man
 
 Small example:
 
-![Setting the current frame](https://github.com/Demexis/Starbound-ColorOptionsPicker/blob/master/Readme/readme_frame_setup_example.png)
+![Example](https://github.com/Demexis/Starbound-ColorOptionsPicker/blob/master/Readme/readme_frame_setup_example.png)
