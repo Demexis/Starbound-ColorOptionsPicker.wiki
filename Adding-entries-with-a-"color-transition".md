@@ -6,4 +6,4 @@ You can select multiple colors by using _**"Shift+LMB"**_ or _**"Ctrl+LMB"**_.
 
 There is also an alternative. You can click on a specific image pixel under the "Original Sprite" label. If you select a pixel in the image under the "Colored Sprite" label, then in addition to adding it, a window will also open for editing the selected color.
 
-![Selecting Original Sprite's Colors](https://github.com/Demexis/Starbound-ColorOptionsPicker/blob/master/Readme/readme_originalSprite.png)
+![Original Sprite](https://github.com/Demexis/Starbound-ColorOptionsPicker/blob/master/Readme/readme_originalSprite.png)
