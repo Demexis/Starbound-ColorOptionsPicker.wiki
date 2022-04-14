@@ -12,4 +12,4 @@ By clicking the "OK" button, another window with the JSON text will appear:
 
 ![Export Data](https://github.com/Demexis/Starbound-ColorOptionsPicker/blob/master/Readme/overview_img_export.png)
 
-Now you can either manually select and copy the part you need with "Ctrl + C", or click on the "Copy to Clipboard" button to copy the text to the clipboard, or click on the "Save As" button to save the export to text file.
+Now you can either manually select and copy the part you need with **"Ctrl + C"**, or click on the **"Copy to Clipboard"** button to copy the text to the clipboard, or click on the **"Save As"** button to save the export to text file.
